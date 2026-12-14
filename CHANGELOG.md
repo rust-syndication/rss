@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `features = ["atom"]` or `["with-serde"]` without default features no longer compiles `derive_builder`. [`#206`](https://github.com/rust-syndication/rss/pull/206)
+
 ## 2.1.2 - 2026-09-10
 
 - Escape XML special characters in namespace URIs when writing channels. [`#196`](https://github.com/rust-syndication/rss/pull/196)
